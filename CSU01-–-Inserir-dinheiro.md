@@ -33,7 +33,4 @@ Ações do Ator | Ações do Sistema
 
 <!--EndFragment-->
 </body>
-</html>[Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda](https://github.com/Rafael-Sabugari/Source-Code-Inspection/wiki/CSU01-%E2%80%93-Inserir-dinheiro#fluxo-de-exce%C3%A7%C3%A3o-1-3a-o-sistema-n%C3%A3o-valida-a-nota-de-papel-moeda)
-Ações do Ator	Ações do Sistema
-1. O Sistema devolve a nota de papel-moeda.
-2. Enquanto o Cliente não retirar a
+</html>
